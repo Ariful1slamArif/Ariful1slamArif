@@ -31,4 +31,4 @@ Selected for CodeAlpha’s virtual AI internship, focused on practical assignmen
 
 ## Connect
 
-[GitHub](https://github.com/Ariful1slamArif)
+[LinkedIn](https://bd.linkedin.com/in/ariful-islam-20b901448) · [Email](mailto:islam2305101610@diu.edu.bd) · [GitHub](https://github.com/Ariful1slamArif)
