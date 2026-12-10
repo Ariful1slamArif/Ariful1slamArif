@@ -7,6 +7,7 @@ CSE student at **Daffodil International University**, Dhaka. I build web apps an
 | Project | What it does | Built with |
 |---|---|---|
 | [ResearchLens](https://github.com/Ariful1slamArif/researchlens-paper-explorer) | Search live arXiv papers, discover related work and keep a reading list | FastAPI · SQLite · JavaScript · pytest |
+| [Recall Flashcards](https://github.com/Ariful1slamArif/recall-flashcards) · [live demo](https://ariful1slamarif.github.io/recall-flashcards/) | Build decks, study with recall prompts and track progress in your browser | HTML · CSS · JavaScript |
 | [Smart Study Planner](https://github.com/Ariful1slamArif/smart-study-planner) | Turns a subject, daily study time and deadline into a day-by-day study plan | FastAPI · Jinja2 · pytest |
 | [Daily Wins](https://github.com/Ariful1slamArif/daily-wins) · [live demo](https://ariful1slamarif.github.io/daily-wins/) | Lightweight daily task list saved in your browser | HTML · CSS · JavaScript |
 | [FastAPI Model Serving Demo](https://github.com/Ariful1slamArif/fastapi-model-serving-demo) | Validated text-classification API with health checks and tests | FastAPI · Pydantic · pytest |
