@@ -8,7 +8,9 @@ CSE student at **Daffodil International University**, Dhaka. I build web apps an
 |---|---|---|
 | [ResearchLens](https://github.com/Ariful1slamArif/researchlens-paper-explorer) | Search live arXiv papers, discover related work and keep a reading list | FastAPI · SQLite · JavaScript · pytest |
 | [Smart Study Planner](https://github.com/Ariful1slamArif/smart-study-planner) | Turns a subject, daily study time and deadline into a day-by-day study plan | FastAPI · Jinja2 · pytest |
-| [Daily Wins](https://github.com/Ariful1slamArif/daily-wins) | Lightweight daily task list saved in your browser | HTML · CSS · JavaScript |
+| [Daily Wins](https://github.com/Ariful1slamArif/daily-wins) · [live demo](https://ariful1slamarif.github.io/daily-wins/) | Lightweight daily task list saved in your browser | HTML · CSS · JavaScript |
+| [FastAPI Model Serving Demo](https://github.com/Ariful1slamArif/fastapi-model-serving-demo) | Validated text-classification API with health checks and tests | FastAPI · Pydantic · pytest |
+| [MSCA-KD Demo](https://github.com/Ariful1slamArif/msca-kd-demo) · [live demo](https://ariful1slamarif.github.io/msca-kd-demo/) | In-browser research demo for dental X-ray image classification | Python · ONNX · JavaScript |
 
 ## Tech I use
 
