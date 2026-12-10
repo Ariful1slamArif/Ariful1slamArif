@@ -2,6 +2,11 @@
 
 CSE student at **Daffodil International University** focused on building a career in **AI engineering**. I build Python/FastAPI services and explore ML inference and model serving, including running an ONNX model in the browser. I’m especially interested in reliable AI inference systems and the backend engineering behind them.
 
+## Experience
+
+**Artificial Intelligence Intern — CodeAlpha** *(Virtual · Dec 10, 2026 – Jan 10, 2027)*  
+Selected for CodeAlpha’s virtual AI internship, focused on practical assignments and projects related to Artificial Intelligence.
+
 ## Featured projects
 
 | Project | What it demonstrates | Built with |
