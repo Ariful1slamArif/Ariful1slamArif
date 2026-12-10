@@ -6,9 +6,9 @@ CSE student at **Daffodil International University**, Dhaka. I build web apps an
 
 | Project | What it does | Built with |
 |---|---|---|
-| ResearchLens | Search live arXiv papers, discover related work and keep a reading list | FastAPI · SQLite · JavaScript · pytest |
-| Smart Study Planner | Turns a subject, daily study time and deadline into a day-by-day study plan | FastAPI · Jinja2 · pytest |
-| Daily Wins | Lightweight daily task list saved in your browser | HTML · CSS · JavaScript |
+| [ResearchLens](https://github.com/Ariful1slamArif/researchlens-paper-explorer) | Search live arXiv papers, discover related work and keep a reading list | FastAPI · SQLite · JavaScript · pytest |
+| [Smart Study Planner](https://github.com/Ariful1slamArif/smart-study-planner) | Turns a subject, daily study time and deadline into a day-by-day study plan | FastAPI · Jinja2 · pytest |
+| [Daily Wins](https://github.com/Ariful1slamArif/daily-wins) | Lightweight daily task list saved in your browser | HTML · CSS · JavaScript |
 
 ## Tech I use
 
@@ -24,4 +24,4 @@ CSE student at **Daffodil International University**, Dhaka. I build web apps an
 
 ## Connect
 
-[GitHub](https://github.com/Ariful1slamArif) · [Email](mailto:islam2305101610@diu.edu.bd)
+[GitHub](https://github.com/Ariful1slamArif)
