@@ -23,14 +23,21 @@ I’m a Computer Science and Engineering student at **Daffodil International Uni
 - 🌐 Exploring practical inference with ONNX Runtime, including in the browser
 - 🤝 Open to student collaborations and AI/ML internship opportunities
 
+## 💼 Experience
+
+**Artificial Intelligence Intern — CodeAlpha** · *Virtual · Dec 2026 – Jan 2027*  
+Selected for a virtual internship focused on practical AI assignments and project work.
+
 ## 🚀 Selected projects
 
 | Project | What it shows | Stack |
 | --- | --- | --- |
 | [**MSCA-KD**](https://github.com/Ariful1slamArif/msca-kd-demo) · [Live demo](https://ariful1slamarif.github.io/msca-kd-demo/) | Undergraduate research on compact, five-class pediatric dental X-ray classification. The ONNX demo runs in the browser and does not upload images. **Research demo only; not for clinical diagnosis.** | PyTorch · ONNX Runtime Web · JavaScript |
 | [**ResearchLens**](https://github.com/Ariful1slamArif/researchlens-paper-explorer) | Search arXiv metadata and save papers to a reading list. Its summaries and keyword signals are transparent demo heuristics, not generated AI analysis. | FastAPI · SQLite · JavaScript · pytest |
-| [**AI Model Serving API**](https://github.com/Ariful1slamArif/fastapi-model-serving-demo) | A typed prediction API with request validation, health checks, generated docs, and tests. Its included classifier is rule-based, not a trained ML model. | FastAPI · Pydantic · pytest |
+| [**fastapi-model-serving-demo**](https://github.com/Ariful1slamArif/fastapi-model-serving-demo) | A typed prediction API with request validation, health checks, generated docs, and tests. Its included classifier is rule-based, not a trained ML model. | FastAPI · Pydantic · pytest |
 | [**Smart Study Planner**](https://github.com/Ariful1slamArif/smart-study-planner) | A small API and web interface that turns study time and a deadline into a suggested schedule. | FastAPI · Jinja2 · Pydantic · pytest |
+
+**More live demos:** [Recall — Flashcard Study](https://ariful1slamarif.github.io/recall-flashcards/) · [Daily Wins](https://ariful1slamarif.github.io/daily-wins/)
 
 ## 🛠️ Tools I use
 
