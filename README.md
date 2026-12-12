@@ -49,7 +49,7 @@ I’m a Computer Science and Engineering student at **Daffodil International Uni
 
 ## 📫 Connect
 
-[GitHub](https://github.com/Ariful1slamArif) · [LinkedIn](https://bd.linkedin.com/in/ariful-islam-20b901448)
+[GitHub](https://github.com/Ariful1slamArif) · [LinkedIn](https://bd.linkedin.com/in/ariful-islam-20b901448) · [Email](mailto:islam2305101610@diu.edu.bd)
 
 ---
 
